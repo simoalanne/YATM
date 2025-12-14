@@ -1,0 +1,186 @@
+{
+  "tags": [
+    {
+      "id": 1,
+      "name": "household chore"
+    },
+    {
+      "id": 2,
+      "name": "school"
+    },
+    {
+      "id": 3,
+      "name": "hobby"
+    },
+    {
+      "id": 4,
+      "name": "important"
+    },
+    {
+      "id": 5,
+      "name": "full stack"
+    },
+    {
+      "id": 6,
+      "name": "foo"
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "name": "feed the cat",
+      "tags": "1,4",
+      "additional_data": 0
+    },
+    {
+      "id": 2,
+      "name": "code",
+      "tags": "2,3,5",
+      "additional_data": 1
+    },
+    {
+      "id": 3,
+      "name": "sleep",
+      "tags": "4,6",
+      "additional_data": 2
+    },
+    {
+      "id": 4,
+      "name": "breathe",
+      "tags": "3,6",
+      "additional_data": 3
+    }
+  ],
+  "timestamps": [
+    {
+      "id": 1,
+      "timestamp": "2024-11-11 16:23:02.000",
+      "task": 1,
+      "type": 0
+    },
+    {
+      "id": 2,
+      "timestamp": "2024-11-11 16:28:33.542",
+      "task": 1,
+      "type": 1
+    },
+    {
+      "id": 3,
+      "timestamp": "2024-11-11 20:12:04.823",
+      "task": 1,
+      "type": 0
+    },
+    {
+      "id": 4,
+      "timestamp": "2024-11-11 21:48:59.002",
+      "task": 1,
+      "type": 1
+    },
+    {
+      "id": 5,
+      "timestamp": "2024-11-12 00:52:00.999",
+      "task": 1,
+      "type": 0
+    },
+    {
+      "id": 6,
+      "timestamp": "2024-11-12 01:04:14.000",
+      "task": 1,
+      "type": 1
+    },
+    {
+      "id": 7,
+      "timestamp": "2024-11-12 06:34:17.000",
+      "task": 1,
+      "type": 0
+    },
+    {
+      "id": 8,
+      "timestamp": "2024-11-11 13:13:13.345",
+      "task": 2,
+      "type": 0
+    },
+    {
+      "id": 9,
+      "timestamp": "2024-11-12 04:10:06.917",
+      "task": 2,
+      "type": 1
+    },
+    {
+      "id": 10,
+      "timestamp": "2024-11-12 14:01:07.427",
+      "task": 2,
+      "type": 0
+    },
+    {
+      "id": 11,
+      "timestamp": "2024-11-12 16:13:13.555",
+      "task": 2,
+      "type": 1
+    },
+    {
+      "id": 12,
+      "timestamp": "2024-11-12 19:44:26.231",
+      "task": 2,
+      "type": 0
+    },
+    {
+      "id": 13,
+      "timestamp": "2024-11-12 21:39:09.111",
+      "task": 2,
+      "type": 1
+    },
+    {
+      "id": 14,
+      "timestamp": "2024-11-11 21:00:00.000",
+      "task": 3,
+      "type": 0
+    },
+    {
+      "id": 15,
+      "timestamp": "2024-11-12 10:00:00.000",
+      "task": 3,
+      "type": 1
+    },
+    {
+      "id": 16,
+      "timestamp": "2024-11-10 21:00:00.000",
+      "task": 4,
+      "type": 0
+    },
+    {
+      "id": 17,
+      "timestamp": "2024-11-11 10:00:00.000",
+      "task": 4,
+      "type": 1
+    },
+    {
+      "id": 18,
+      "timestamp": "2024-11-11 21:00:00.000",
+      "task": 4,
+      "type": 0
+    },
+    {
+      "id": 19,
+      "timestamp": "2024-11-12 10:00:00.000",
+      "task": 4,
+      "type": 1
+    }
+  ],
+  "options": [
+    {
+      "id": 1,
+      "theme": "default",
+      "alternative": 0,
+      "own_textual_data": ""
+    }
+  ],
+  "_meta": {
+    "nextId": {
+      "tags": 7,
+      "tasks": 5,
+      "timestamps": 20,
+      "options": 2
+    }
+  }
+}
